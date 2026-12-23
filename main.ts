@@ -104,7 +104,7 @@ function midpoint(a: Touch, b: Touch): Point {
 }
 
 export default class ReadingZoomPlugin extends Plugin {
-	settings: ReadingZoomSettings;
+	settings!: ReadingZoomSettings;
 	private states = new Map<HTMLElement, ZoomState>();
 	private gesture: PinchGesture | null = null;
 	private indicatorTimers = new WeakMap<HTMLElement, number>();

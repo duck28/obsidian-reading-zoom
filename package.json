@@ -10,10 +10,10 @@
 	},
 	"license": "MIT",
 	"devDependencies": {
-		"@types/node": "^20.0.0",
-		"esbuild": "^0.25.12",
+		"@types/node": "^20.19.43",
+		"esbuild": "^0.28.2",
 		"obsidian": "latest",
-		"typescript": "^5.4.0"
+		"typescript": "^7.0.2"
 	},
 	"dependencies": {
 		"@codemirror/view": "6.43.13"
